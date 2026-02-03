@@ -1,0 +1,57 @@
+<div class="surface card-pad stack" data-form-root>
+  <div class="row spread wrap">
+    <div class="stack" style="gap: var(--space-1);">
+      <h2 class="section-title" data-form-title>Post a listing</h2>
+      <div class="muted">Create or edit your listing.</div>
+    </div>
+    <div class="row wrap">
+      <button class="btn" type="button" data-form-cancel>Cancel</button>
+      <button class="btn btn-ghost app-hidden" type="button" data-form-delete>Delete</button>
+    </div>
+  </div>
+
+  <div id="listing-form-msg" class="app-hidden" aria-live="polite"></div>
+
+  <form class="form" data-listing-form>
+    <div class="field">
+      <label class="label" for="listing-title">Title</label>
+      <input class="input" id="listing-title" name="title" type="text" maxlength="80" required />
+    </div>
+
+    <div class="field">
+      <label class="label" for="listing-price">Price</label>
+      <input class="input" id="listing-price" name="price" type="number" min="0" step="1" inputmode="numeric" required />
+    </div>
+
+    <div class="field">
+      <label class="label" for="listing-category">Category</label>
+      <select class="select" id="listing-category" name="category" required>
+        <option value="vehicles">Vehicles</option>
+        <option value="home">Home</option>
+        <option value="electronics">Electronics</option>
+        <option value="sports">Sports</option>
+        <option value="other">Other</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label class="label" for="listing-location">Location</label>
+      <input class="input" id="listing-location" name="location" type="text" maxlength="60" required />
+    </div>
+
+    <div class="field">
+      <label class="label" for="listing-image-url">Image URL</label>
+      <input class="input" id="listing-image-url" name="imageUrl" type="url" inputmode="url" />
+    </div>
+
+    <div class="field">
+      <label class="label" for="listing-description">Description</label>
+      <textarea class="textarea" id="listing-description" name="description" required></textarea>
+    </div>
+
+    <div class="form-actions">
+      <button class="btn btn-primary" type="submit" data-form-submit>Publish</button>
+      <span class="hint" data-form-hint>Your listing will be visible to signed-in users of this app.
+    </div>
+  </form>
+</div>

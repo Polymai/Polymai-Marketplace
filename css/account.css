@@ -1,0 +1,34 @@
+#app-account{
+  width:100%;
+}
+.account-grid{
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0, 1fr));
+  gap:var(--space-4);
+}
+@media (max-width: 860px){
+  .account-grid{
+    grid-template-columns:1fr;
+  }
+}
+.account-card{
+  padding:var(--space-4);
+}
+.account-title{
+  margin:0;
+  font-size:var(--text-lg);
+}
+.account-line{
+  font-size:var(--text-sm);
+  color:var(--color-muted);
+}
+.account-status{
+  font-size:var(--text-sm);
+  color:var(--color-muted);
+}
+.account-status.is-error{
+  color:#b91c1c;
+}
+.account-status.is-ok{
+  color:#166534;
+}

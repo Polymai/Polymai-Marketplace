@@ -1,0 +1,49 @@
+<div class="auth-wrap">
+  <div class="surface auth-card stack">
+    <div class="stack">
+      <h1 class="auth-title">Welcome</h1>
+      <p class="auth-subtitle">Sign in to browse and post listings.</p>
+    </div>
+
+    <div class="auth-tabs" role="tablist" aria-label="Authentication">
+      <button class="auth-tab" type="button" role="tab" aria-selected="true" aria-controls="auth-panel-signin" data-auth-tab="signin">Sign in</button>
+      <button class="auth-tab" type="button" role="tab" aria-selected="false" aria-controls="auth-panel-signup" data-auth-tab="signup">Sign up</button>
+    </div>
+
+    <div id="auth-msg" class="app-hidden" aria-live="polite"></div>
+
+    <div id="auth-panel-signin" role="tabpanel" aria-label="Sign in" class="stack" data-auth-panel="signin">
+      <form class="form" data-auth-form="signin">
+        <div class="field">
+          <label class="label" for="signin-email">Email</label>
+          <input class="input" id="signin-email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label class="label" for="signin-password">Password</label>
+          <input class="input" id="signin-password" name="password" type="password" autocomplete="current-password" required />
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Sign in</button>
+        </div>
+      </form>
+      <p class="hint">You will stay signed in on this device.</p>
+    </div>
+
+    <div id="auth-panel-signup" role="tabpanel" aria-label="Sign up" class="stack app-hidden" data-auth-panel="signup">
+      <form class="form" data-auth-form="signup">
+        <div class="field">
+          <label class="label" for="signup-email">Email</label>
+          <input class="input" id="signup-email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label class="label" for="signup-password">Password</label>
+          <input class="input" id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" required />
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Create account</button>
+        </div>
+      </form>
+      <p class="hint">Password must be at least 8 characters.</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Polymai Blocket-style Marketplace</title>
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+    <link rel="stylesheet" href="css/marketplace.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="stylesheet" href="css/account.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header id="app-header"></header>
+
+      <main id="app-shell">
+        <section id="auth-root"></section>
+
+        <section id="app-main"></section>
+        <section id="app-listing-detail"></section>
+        <section id="app-listing-form"></section>
+        <section id="app-account"></section>
+
+        <template id="tpl-listing-card"></template>
+      </main>
+
+      <footer id="app-footer"></footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.min.js"></script>
+
+    <script src="data/appConfig.js"></script>
+    <script src="data/supabaseConfig.js"></script>
+
+    <script src="js/mounts.js"></script>
+    <script src="js/supabaseClient.js"></script>
+    <script src="js/authGate.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/listingsData.js"></script>
+    <script src="js/listingsUI.js"></script>
+    <script src="js/accountUI.js"></script>
+    <script src="js/appBoot.js"></script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+<div class="stack">
+  <div class="surface card-pad market-top">
+    <div class="market-bar">
+      <div class="stack" style="gap: var(--space-1);">
+        <h2 class="section-title">Browse listings</h2>
+        <div class="muted" id="market-subtitle">Search and filter by category.</div>
+      </div>
+
+      <div class="row wrap">
+        <form class="inline-form" data-market-search-form>
+          <input class="input" type="search" name="q" placeholder="Search (e.g. bike, sofa, laptop)" aria-label="Search listings" data-market-search />
+          <button class="btn" type="submit">Search</button>
+        </form>
+        <button class="btn btn-primary" type="button" data-market-create>Post a listing</button>
+      </div>
+    </div>
+
+    <div class="chips" aria-label="Categories" data-market-categories>
+      <button class="chip" type="button" aria-pressed="true" data-cat="all">All</button>
+      <button class="chip" type="button" aria-pressed="false" data-cat="vehicles">Vehicles</button>
+      <button class="chip" type="button" aria-pressed="false" data-cat="home">Home</button>
+      <button class="chip" type="button" aria-pressed="false" data-cat="electronics">Electronics</button>
+      <button class="chip" type="button" aria-pressed="false" data-cat="sports">Sports</button>
+      <button class="chip" type="button" aria-pressed="false" data-cat="other">Other</button>
+    </div>
+  </div>
+
+  <div id="market-results" class="market-grid" aria-label="Listings"></div>
+  <div id="market-empty" class="surface empty-state app-hidden">No listings match your search.</div>
+</div>

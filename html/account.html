@@ -1,0 +1,42 @@
+<div class="stack">
+  <div class="row spread wrap">
+    <h2 class="section-title">Account</h2>
+    <button class="btn" type="button" data-account-logout>Log out</button>
+  </div>
+
+  <div class="account-grid">
+    <div class="surface account-card stack">
+      <h3 class="account-title">Profile</h3>
+      <div class="account-line">Signed in as: <span data-account-email></div>
+
+      <div id="account-profile-status" class="account-status app-hidden" aria-live="polite"></div>
+
+      <form class="form" data-account-profile-form>
+        <div class="field">
+          <label class="label" for="account-display-name">Display name</label>
+          <input class="input" id="account-display-name" name="display_name" type="text" maxlength="50" placeholder="e.g. Alex" />
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Save</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="surface account-card stack">
+      <h3 class="account-title">Security</h3>
+      <div id="account-password-status" class="account-status app-hidden" aria-live="polite"></div>
+
+      <form class="form" data-account-password-form>
+        <div class="field">
+          <label class="label" for="account-new-password">New password</label>
+          <input class="input" id="account-new-password" name="password" type="password" autocomplete="new-password" minlength="8" required />
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit">Change password</button>
+        </div>
+      </form>
+
+      <p class="hint">Password must be at least 8 characters.</p>
+    </div>
+  </div>
+</div>
